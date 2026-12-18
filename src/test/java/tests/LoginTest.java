@@ -7,6 +7,7 @@ import pages.InventoryPage;
 import pages.LoginPage;
 
 public class LoginTest extends BaseTest {
+	// Added login test validation in feature branch
     @Test
     public void validUserCanLogin() {
         LoginPage login = new LoginPage(driver);
